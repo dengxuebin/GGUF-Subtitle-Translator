@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.gguf_translate.checkpoint.json
+*.gguf_translate.checkpoint.json.*
+logs/
+translated/
+*.partial.*
